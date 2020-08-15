@@ -31,3 +31,5 @@ The folder contained within the .7z file will be placed inside of the plugins fo
 Now you can reopen your project using the .uproject file in the root of your project folder. The plugin is installed properly now but to view the content that comes with it we need to change View Options in our content browser. Enable "Show Plugin Content" and enable the sidebar to see the plugin content folders.
 
 ![](https://github.com/TwitchBlade/ALS-Wiki/blob/master/SetupContentBrowser.jpg?raw=true)
+
+The next guide will cover how to actually implement ALS into a custom CharacterBP and Controller.
