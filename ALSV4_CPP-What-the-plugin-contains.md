@@ -6,15 +6,15 @@ ALSV4_CPP C++ Classes
   * rotation mode, updating rotations in air and on ground
   * update of mantle
   * switch of camera modes
-* **Character/ALSCharacter**: It's a subclass of ALSBaseCharacter. This class just has the purpose to demonstrate that you can specialize ALSBaseCharacter class in subclasses to add some specific functionality. In principle all stuff contained here can go in ALSBaseCharacter. It contains:
+* Character/ALSCharacter: It's a subclass of ALSBaseCharacter. This class just has the purpose to demonstrate that you can specialize ALSBaseCharacter class in subclasses to add some specific functionality. In principle all stuff contained here can go in ALSBaseCharacter. It contains:
   * functionality to attach an object to the hand of the character (example torch) - AttachToHand() function
 * Character/ALSCharacterMovementComponent: Not clear to me what it does
 * Character/ALSPlayerCameraManager: Manages the camera rotation, trying to smooth the movement of the camera
 * Character/ALSPlayerController: Only manages the Possess of new char, but you can basically ignore this class
 * AI/ALSAIController: Sets the Behaviour Tree of NPCs to /CharacterLogic/AI/ALS_BT_AICharacter. If you dont need NPC in your game you can ignore this, and all other classes under /AI
 * AI/ALS_BTTask_GetRandomLocation: using the Navigation System, searches for the next random location where the NPC will move to.
-* AI/ALS_BTTask_SetFocusToPlayer: 
-* Animation/ALSCharacterAnimInstance
+* AI/ALS_BTTask_SetFocusToPlayer: used by some NPC to set their focus to the current player, so they can follow him, or look at him.
+* **Animation/ALSCharacterAnimInstance**: Is one of the most important classes of the system. It manages the update of all the core variables, in particular through UpdateLayerValues() function, which is then sending the information to the ALS_AnimBP.
 * Animation/ALSPlayerCameraBehaviour
 * Animation/Notify/*
 * Library/ALSMathLibrary
