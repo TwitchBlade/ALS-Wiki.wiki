@@ -1,5 +1,11 @@
 ALSV4_CPP C++ Classes
-* Character/ALSBaseCharacter
+* **Character/ALSBaseCharacter**: This is one of the most important classes of the system. It contains:
+  * the setup of the player input (SetupPlayerInputComponent function)
+  * the update of character movement while on ground, mantle checks and ragdoll (Tick function)
+  * set of movement state, gait, actions, stance
+  * rotation mode, updating rotations in air and on ground
+  * update of mantle
+  * switch of camera modes
 * Character/ALSCharacter
 * Character/ALSCharacterMovementComponent
 * Character/ALSPlayerCameraManager
