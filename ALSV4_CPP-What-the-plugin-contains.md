@@ -14,10 +14,10 @@ ALSV4_CPP C++ Classes
 * AI/ALSAIController: Sets the Behaviour Tree of NPCs to /CharacterLogic/AI/ALS_BT_AICharacter. If you dont need NPC in your game you can ignore this, and all other classes under /AI
 * AI/ALS_BTTask_GetRandomLocation: using the Navigation System, searches for the next random location where the NPC will move to.
 * AI/ALS_BTTask_SetFocusToPlayer: used by some NPC to set their focus to the current player, so they can follow him, or look at him.
-* **Animation/ALSCharacterAnimInstance**: Is one of the most important classes of the system. It manages the update of all the core variables, in particular through UpdateLayerValues() function, which is then sending the information to the ALS_AnimBP.
-* Animation/ALSPlayerCameraBehaviour
-* Animation/Notify/*
-* Library/ALSMathLibrary
+* **Animation/ALSCharacterAnimInstance**: Is one of the most important classes of the system. It manages the update of all the core variables, in particular through UpdateLayerValues(), UpdateMovementValues(), UpdateRotationValues() functions, which are then sending the information to the ALS_AnimBP.
+* Animation/ALSPlayerCameraBehaviour: gets the information about stance, gait, action, rotation ... and set those on the camera.
+* Animation/Notify/*: tbd
+* Library/ALSMathLibrary: Various Math functions 
 
 ALSV4_CPP Content
 * Audio
