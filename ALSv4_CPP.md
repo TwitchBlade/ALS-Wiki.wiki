@@ -2,3 +2,4 @@
 
 Resources:
 * [Starting a new Project](https://github.com/TwitchBlade/ALS-Wiki/wiki/Starting-a-New-Project)
+* [What the plugin contains](https://github.com/TwitchBlade/ALS-Wiki/wiki/ALS4CPP-What-the-plugin-contains)
