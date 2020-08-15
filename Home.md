@@ -14,8 +14,8 @@ This is a WIP page for ALS related issues the fixes for them and issues I seen a
 
 * How the system work at high level: character setup, layers, state machines, ...
 * Details on Character Setup:
- * How to import the ALS character into your project
- * How to import the ALS logic/BP/anims in your project if you already have a character setup there
+  * How to import the ALS character into your project
+  * How to import the ALS logic/BP/anims in your project if you already have a character setup there
 * Details on State Machines (which are used for what, how those interact between each other, priorities, ...)
 * How to add a new layered animation
 * ... more?
