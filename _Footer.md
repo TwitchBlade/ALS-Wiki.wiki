@@ -1,0 +1,1 @@
+All of this information is community sourced and compiled here for ease of use and to avoid digging through backlogs of chat logs. None of this is official and may be incorrect as updates occur. If there are any errors or anything you wish to be added message me on Discord. You can find me (Twitch_Blade) as part of the official [ALS discord](https://discord.gg/wYYMHFu) community.
