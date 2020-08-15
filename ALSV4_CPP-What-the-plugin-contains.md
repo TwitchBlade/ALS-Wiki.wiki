@@ -1,3 +1,6 @@
+This page lists all the assets and C++ classes part of the plugin. In **bold **you have the most relevant ones, if you want to study the system you can start from those.
+
+
 ## ALSV4_CPP C++ Classes
 * **Character/ALSBaseCharacter**: Is one of the most important classes of the system. It's a subclass of Unreal Engine ACharacter class. It contains:
   * the setup of the player input - SetupPlayerInputComponent() function
