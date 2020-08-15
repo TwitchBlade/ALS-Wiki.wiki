@@ -8,12 +8,12 @@ ALSV4_CPP C++ Classes
   * switch of camera modes
 * **Character/ALSCharacter**: It's a subclass of ALSBaseCharacter. This class just has the purpose to demonstrate that you can specialize ALSBaseCharacter class in subclasses to add some specific functionality. In principle all stuff contained here can go in ALSBaseCharacter. It contains:
   * functionality to attach an object to the hand of the character (example torch) - AttachToHand() function
-* Character/ALSCharacterMovementComponent
-* Character/ALSPlayerCameraManager
-* Character/ALSPlayerController
-* AI/ALSAIController
-* AI/ALS_BTTask_GetRandomLocation
-* AI/ALS_BTTask_SetFocusToPlayer
+* Character/ALSCharacterMovementComponent: Not clear to me what it does
+* Character/ALSPlayerCameraManager: Manages the camera rotation, trying to smooth the movement of the camera
+* Character/ALSPlayerController: Only manages the Possess of new char, but you can basically ignore this class
+* AI/ALSAIController: Sets the Behaviour Tree of NPCs to /CharacterLogic/AI/ALS_BT_AICharacter. If you dont need NPC in your game you can ignore this, and all other classes under /AI
+* AI/ALS_BTTask_GetRandomLocation: using the Navigation System, searches for the next random location where the NPC will move to.
+* AI/ALS_BTTask_SetFocusToPlayer: 
 * Animation/ALSCharacterAnimInstance
 * Animation/ALSPlayerCameraBehaviour
 * Animation/Notify/*
