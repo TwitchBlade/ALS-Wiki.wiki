@@ -6,7 +6,7 @@ ALSV4_CPP C++ Classes
   * rotation mode, updating rotations in air and on ground
   * update of mantle
   * switch of camera modes
-* **Animation/ALSCharacterAnimInstance**: Is one of the most important classes of the system. It manages the update of all the core variables, in particular through UpdateLayerValues(), UpdateMovementValues(), UpdateRotationValues() functions, which are then sending the information to the ALS_AnimBP.
+* **Animation/ALSCharacterAnimInstance**: Is one of the most important classes of the system. It's a subclass of Unreal Engine UAnimInstance class. It manages the update of all the core variables, in particular through UpdateLayerValues(), UpdateMovementValues(), UpdateRotationValues() functions, which are then sending the information to the ALS_AnimBP.
 * Character/ALSCharacter: It's a subclass of ALSBaseCharacter. This class just has the purpose to demonstrate that you can specialize ALSBaseCharacter class in subclasses to add some specific functionality. In principle all stuff contained here can go in ALSBaseCharacter. It contains:
   * functionality to attach an object to the hand of the character (example torch) - AttachToHand() function
 * Character/ALSCharacterMovementComponent: Not clear to me what it does
@@ -20,9 +20,23 @@ ALSV4_CPP C++ Classes
 * Library/ALSMathLibrary: Various Math functions 
 
 ALSV4_CPP Content
-* Audio
+* Audio: Footstep sounds, UI sounds, background noise sounds.
 * Blueprints
+  * AnimModifiers
+  * CameraSystem
+  * CharacterLogic
+  * GameModes
+  * Misc
+  * UI
 * CharacterAssets
+  * AnimationExamples
+    * Actions
+    * AimOffsets
+    * Base
+    * Overlay
+  * Materials
+  * Meshes
+  * Physical Assets
 * Data
 * Environment
 * Levels
