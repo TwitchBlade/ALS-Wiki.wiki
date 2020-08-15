@@ -32,7 +32,8 @@ Now you can reopen your project using the .uproject file in the root of your pro
 
 ![](https://github.com/TwitchBlade/ALS-Wiki/blob/master/SetupContentBrowser.jpg?raw=true)
 
-To open the testing level included open this map located in ALSV4_CPP Content/AdvancedLocomotionV4/Levels/ALS_DemoLevel
+To open the testing level included open this map located in 
+ALSV4_CPP Content/AdvancedLocomotionV4/Levels/ALS_DemoLevel
 
 ![](https://github.com/TwitchBlade/ALS-Wiki/blob/master/LevelsMenu.jpg?raw=true)
 
