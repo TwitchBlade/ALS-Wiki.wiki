@@ -6,7 +6,9 @@ This is a WIP page for ALS related issues the fixes for them and issues I seen a
 ### Current versions that exist of ALSv4
 
 * [Official ALSv4 on Marketplace](https://www.unrealengine.com/marketplace/en-US/product/advanced-locomotion-system-v1)
-* Doga Replicated CPP plugin port: [Source code repository](https://github.com/dyanikoglu/ALSV4_CPP) [Documentation](https://github.com/TwitchBlade/ALS-Wiki/wiki/ALSv4_CPP)
+* Doga Replicated CPP plugin port:
+  * [Source code repository](https://github.com/dyanikoglu/ALSV4_CPP)
+  * [Documentation](https://github.com/TwitchBlade/ALS-Wiki/wiki/ALSv4_CPP)
 * [Cesio137 Replicated Blueprint](https://github.com/Cesio137/ALSReplicated)
 * [Noms Replicated Blueprint](https://github.com/OfficialNoms/ALSReplicated)
 
