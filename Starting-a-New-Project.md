@@ -16,5 +16,14 @@ This is the template selection menu. Since this is a start from scratch guide we
 
 ![](https://github.com/TwitchBlade/ALS-Wiki/blob/master/UEProjectSettingScreen.jpg)
 
-In this menu it is important to make sure we switch to a C++ project. You will still be able to make everything in blueprints if you like but it is needed to compile the C++ plugin. It is also worth noting that if you never have used a C++ project your going to need to install Visual Studio and its required features. You can find a guide on how to do that [here](https://docs.unrealengine.com/en-US/Programming/Development/VisualStudioSetup/index.html). You can use VS2019 Community edition for this. This is where you would change your project name and save location so don't forget to do that before you move on.
+In this menu it is important to make sure we switch to a C++ project. You will still be able to make everything in blueprints if you like but it is needed to compile the C++ plugin. It is also worth noting that if you never have used a C++ project your going to need to install Visual Studio and its required features. You can find a guide on how to do that [here](https://docs.unrealengine.com/en-US/Programming/Development/VisualStudioSetup/index.html). You can use VS2019 Community edition for this. This is where you would change your project name and save location so don't forget to do that before you move on. Once your ready and you create the project the editor and visual studio will load you can close both of them for now and navigate to your project folder.
 
+![](https://github.com/TwitchBlade/ALS-Wiki/blob/master/ProjectFolderFileExplorer.jpg?raw=true)
+
+Here create a folder named "Plugins". This is where we will place the ALSv4_CPP plugin. You can get the latest version of the plugin [here](https://github.com/dyanikoglu/ALSV4_CPP). Click on Releases on the side and then download the latest release .7z file.
+
+![](https://github.com/TwitchBlade/ALS-Wiki/blob/master/CPPReleasesDownloadButton.jpg?raw=true)
+
+The folder contained within the .7z file will be placed inside of the plugins folder we just created a moment ago. It should look like this.
+
+![](https://github.com/TwitchBlade/ALS-Wiki/blob/master/PlacedInPluginFolder.jpg?raw=true)
