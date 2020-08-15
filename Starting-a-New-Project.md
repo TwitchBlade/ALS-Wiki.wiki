@@ -5,4 +5,4 @@ This page covers how to get started with a brand new project using the ALSv4_CPP
 ##Starting a new project
 
 Start up Unreal Engine and you will be greeted by this screen.
-![](UEStartScreen.jpg)
+![](https://github.com/TwitchBlade/ALS-Wiki/blob/master/UEStartScreen.jpg?raw=true)
