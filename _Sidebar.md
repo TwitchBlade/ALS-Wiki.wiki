@@ -1,4 +1,4 @@
-* [Home](https://github.com/TwitchBlade/ALS-Wiki/wiki)  
+[Home](https://github.com/TwitchBlade/ALS-Wiki/wiki)  
 
 <details><p>
 <summary>Doğa ALSv4_CPP</summary>
