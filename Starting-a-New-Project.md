@@ -1,8 +1,8 @@
-### This page covers how to get started with a brand new project using the ALSv4_CPP plugin.
+## This page covers how to get started with a brand new project using the ALSv4_CPP plugin.
 
 
 
-## Starting a new project
+### Starting a new project
 
 Start up Unreal Engine and you will be greeted by this screen.
 
