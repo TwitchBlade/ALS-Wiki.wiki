@@ -1,4 +1,4 @@
-ALSV4_CPP C++ Classes
+## ALSV4_CPP C++ Classes
 * **Character/ALSBaseCharacter**: Is one of the most important classes of the system. It's a subclass of Unreal Engine ACharacter class. It contains:
   * the setup of the player input - SetupPlayerInputComponent() function
   * the update of character movement while on ground, mantle checks and ragdoll - Tick() function
@@ -19,7 +19,7 @@ ALSV4_CPP C++ Classes
 * Animation/Notify/*: tbd
 * Library/ALSMathLibrary: Various Math functions 
 
-ALSV4_CPP Content
+## ALSV4_CPP Content
 * Audio: Footstep sounds, UI sounds, background noise sounds.
 * Blueprints
   * AnimModifiers
@@ -38,6 +38,8 @@ ALSV4_CPP Content
   * Meshes
   * Physical Assets
 * Data
-* Environment
+* Environment: Contains the meshes, materials and text actors which make the enviroment where the character is moving in the demo level. You should not need any of this in your project.
 * Levels
-* Props
+  * ALS_DemoLevel: the main level to see the features of ALS.
+  * ALS_GridLevel: a simple level with a grid on the ground to see visually the amount of movement.
+* Props: the items used by the character in the demo, like binoculars, bow, M4A1, ...
