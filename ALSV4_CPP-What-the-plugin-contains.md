@@ -39,7 +39,7 @@ This page lists all the assets and C++ classes part of the plugin. In **bold** y
   * MannequinSkeleton/ALS_Mannequin_Skeleton: This is the skeleton of the player model, where you can see how the player is setup, in particular check the Virtual Bones (VB), as those are used in the movement calculations.
   * MannequinSkeleton/ALS_Mannequin_T_Pose: T Pose, seems not to be used anywhere?
   * MannequinSkeleton/Editor: This AnimBP can be used in the editor as a Post Process Instance to modify an animation, which can then be recorded / exported as a new asset.
-  * AnimationExamples
+  * AnimationExamples (this folder is wrongly named "examples", these are actually the animations used in the demo)
     * Actions: Contains Mantle, GetUp, LandRoll animations 
     * AimOffsets: Contains animations to allow the character to look left/right or up/down
     * Base/BasePoses: Crouched and standing animation poses 
@@ -54,6 +54,8 @@ This page lists all the assets and C++ classes part of the plugin. In **bold** y
   * Meshes: demo character and mannequin meshes
   * Physics Assets: physics assets for demo character and mannequin
 * Data
+  * Data/Curves: Curves used to drive the animations making those more natural, example making a head turn faster at the start and slower at the end of the movement.
+  * Data/DataTables: defines the speed of movement for walk/run/sprint
 * Environment: Contains the meshes, materials and text actors which make the enviroment where the character is moving in the demo level. You should not need any of this in your project.
 * Levels
   * ALS_DemoLevel: the main level to see the features of ALS.
