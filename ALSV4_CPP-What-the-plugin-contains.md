@@ -40,13 +40,19 @@ This page lists all the assets and C++ classes part of the plugin. In **bold** y
   * MannequinSkeleton/ALS_Mannequin_T_Pose: T Pose, seems not to be used anywhere?
   * MannequinSkeleton/Editor: This AnimBP can be used in the editor as a Post Process Instance to modify an animation, which can then be recorded / exported as a new asset.
   * AnimationExamples
-    * Actions
-    * AimOffsets
-    * Base
-    * Overlay
-  * Materials
-  * Meshes
-  * Physical Assets
+    * Actions: Contains Mantle, GetUp, LandRoll animations 
+    * AimOffsets: Contains animations to allow the character to look left/right or up/down
+    * Base/BasePoses: Crouched and standing animation poses 
+    * Base/InAir: Jump, Flail, Land animations
+    * Base/InAir/Detail: Lean animations when falling
+    * Base/Locomotion: Walk and run animations for standing and crouched positions
+    * Base/Locomotion/Detail: Lean animations for walk/run
+    * Base/Transitions: Animations to transition from crouched to standing and viceversa
+    * Base/TurnInPlace: Animations to rotate left and right from standing or crouched positions
+    * Overlay: Animations for all overlay states, like carry barrel, aim with bow, aim with pistol, ...
+  * Materials: Materials applied to the demo character
+  * Meshes: demo character and mannequin meshes
+  * Physics Assets: physics assets for demo character and mannequin
 * Data
 * Environment: Contains the meshes, materials and text actors which make the enviroment where the character is moving in the demo level. You should not need any of this in your project.
 * Levels
