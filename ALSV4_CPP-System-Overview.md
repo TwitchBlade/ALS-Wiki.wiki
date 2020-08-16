@@ -1,0 +1,3 @@
+How the system work at high level: character setup, layers, state machines, ...
+
+TBD
