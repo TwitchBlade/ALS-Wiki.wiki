@@ -25,10 +25,13 @@ This page lists all the assets and C++ classes part of the plugin. In **bold **y
 ## ALSV4_CPP Content
 * Audio: Footstep sounds, UI sounds, background noise sounds.
 * Blueprints
-  * AnimModifiers
-  * CameraSystem
+  * AnimModifiers: no idea what these do. ?
+  * CameraSystem: camera mesh and camera skeleton, very little logic in here
   * CharacterLogic
-  * GameModes
+    * ALS_CharacterBP: as for the C++ class this basically contains only the Held object logic, very little.
+    * ALS_Player_Controller: creates the HUD and add to viewport, contains the key inputs to execute the HUD commands (like show char info, debug view, etc..). Nothing else.
+  * CharacterLogic/AI: contains the Behaviour Tree for NPCs to search random locations , move, wait and focus on player
+  * GameModes: 
   * Misc
   * UI
 * CharacterAssets
