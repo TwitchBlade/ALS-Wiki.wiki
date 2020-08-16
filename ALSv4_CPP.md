@@ -3,3 +3,15 @@
 Resources:
 * [Starting a new Project](https://github.com/TwitchBlade/ALS-Wiki/wiki/ALSV4_CPP-Starting-a-New-Project)
 * [What the plugin contains](https://github.com/TwitchBlade/ALS-Wiki/wiki/ALSV4_CPP-What-the-plugin-contains)
+
+
+### Needed documentation
+
+* How the system work at high level: character setup, layers, state machines, ...
+* Details on Character Setup:
+  * How to import the ALS character into your project
+  * How to import the ALS logic/BP/anims in your project if you already have a character setup there
+* Details on State Machines (which are used for what, how those interact between each other, priorities, ...)
+* How to add a new layered animation
+* Migration from ALSV3
+* ... more?
