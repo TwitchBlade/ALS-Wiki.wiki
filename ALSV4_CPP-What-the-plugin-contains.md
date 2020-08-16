@@ -1,4 +1,4 @@
-This page lists all the assets and C++ classes part of the plugin. In **bold **you have the most relevant ones, if you want to study the system you can start from those.
+This page lists all the assets and C++ classes part of the plugin. In **bold** you have the most relevant ones, if you want to study the system you can start from those.
 
 
 ## ALSV4_CPP C++ Classes
@@ -31,10 +31,14 @@ This page lists all the assets and C++ classes part of the plugin. In **bold **y
     * ALS_CharacterBP: as for the C++ class this basically contains only the Held object logic, very little.
     * ALS_Player_Controller: creates the HUD and add to viewport, contains the key inputs to execute the HUD commands (like show char info, debug view, etc..). Nothing else.
   * CharacterLogic/AI: contains the Behaviour Tree for NPCs to search random locations , move, wait and focus on player
-  * GameModes: 
-  * Misc
-  * UI
+  * GameModes: ALS_GameMode_SP sets only the Player Controller and Pawn classes, nothing else
+  * Misc: Camera Shake settings
+  * UI: widgets for HUD, buttons
 * CharacterAssets
+  * **MannequinSkeleton/ALS_AnimBP**: This is the most important BP of the plugin, it contains all state machines to manage player movement, states, overlays. Its a subclass of the C++ class ALSCharacterAnimInstance. 
+  * MannequinSkeleton/ALS_Mannequin_Skeleton: This is the skeleton of the player model, where you can see how the player is setup, in particular check the Virtual Bones (VB), as those are used in the movement calculations.
+  * MannequinSkeleton/ALS_Mannequin_T_Pose: T Pose, seems not to be used anywhere?
+  * MannequinSkeleton/Editor: This AnimBP can be used in the editor as a Post Process Instance to modify an animation, which can then be recorded / exported as a new asset.
   * AnimationExamples
     * Actions
     * AimOffsets
