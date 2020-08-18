@@ -8,6 +8,7 @@ Resources:
 ### Needed documentation
 
 * [System Overview](ALSV4_CPP-System-Overview)
+* [Camera System](ALSV4_CPP-Camera-System)
 * Details on Character Setup:
   * How to import the ALS character into your project
   * How to import the ALS logic/BP/anims in your project if you already have a character setup there
