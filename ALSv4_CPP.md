@@ -11,6 +11,7 @@ Resources:
 * [Camera System](ALSV4_CPP-Camera-System)
 * [Overlay Menu UI](ALSV4_CPP-Overlay-Menu-UI)
 * [Roll action and Roll while landing](ALSV4_CPP-Roll)
+* [Migration ALSV4.3 to ALSV4.4](ALSV4_CPP-Migration-ALSV4.3-to-ALSV4.4)
 * Details on Character Setup:
   * How to import the ALS character into your project
   * How to import the ALS logic/BP/anims in your project if you already have a character setup there
