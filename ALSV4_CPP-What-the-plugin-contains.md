@@ -19,7 +19,7 @@ This page lists all the assets and C++ classes part of the plugin. In **bold** y
 * AI/ALS_BTTask_GetRandomLocation: using the Navigation System, searches for the next random location where the NPC will move to.
 * AI/ALS_BTTask_SetFocusToPlayer: used by some NPC to set their focus to the current player, so they can follow him, or look at him.
 * Animation/ALSPlayerCameraBehaviour: gets the information about stance, gait, action, rotation ... and set those on the camera.
-* Animation/Notify/*: tbd
+* Animation/Notify/*: Used to specialize footstep animation sounds, camera shake and ground state entry
 * Library/ALSMathLibrary: Various Math functions 
 
 ## ALSV4_CPP Content
