@@ -12,7 +12,7 @@ Resources:
 * [Overlay Menu UI](ALSV4_CPP-Overlay-Menu-UI)
 * [Roll action and Roll while landing](ALSV4_CPP-Roll)
 * [Migration ALSV4.3 to ALSV4.4](ALSV4_CPP-Migration-ALSV4.3-to-ALSV4.4)
-* [Footstep sounds] and custom AnimNotify
+* [Footstep sounds](ALSV4_CPP-Footstep-sounds) and custom AnimNotify
 * Details on Character Setup:
   * How to import the ALS character into your project
   * How to import the ALS logic/BP/anims in your project if you already have a character setup there
