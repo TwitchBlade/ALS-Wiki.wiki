@@ -28,6 +28,15 @@ The folder contained within the .7z file will be placed inside of the plugins fo
 
 ![](https://github.com/TwitchBlade/ALS-Wiki/blob/master/PlacedInPluginFolder.jpg?raw=true)
 
+If you are integrating into an existing project you should follow the steps here:
+
+Put Config/DefaultInput.ini from the plugin folder inside your project's config folder. If your project already have this .ini file, merge it into yours.
+
+Add the lines below into your DefaultEngine.ini, below [/Script/Engine.CollisionProfile] tag (Create the tag if it doesn't exist):
+
+`+Profiles=(Name="ALS_Character",CollisionEnabled=QueryAndPhysics,bCanModify=True,ObjectTypeName="Pawn",CustomResponses=((Channel="Visibility",Response=ECR_Ignore),(Channel="Camera",Response=ECR_Ignore),(Channel="Climbable",Response=ECR_Ignore)),HelpMessage="Custom collision settings for the capsule in the ALS_BaseCharacter.")`
+`+DefaultChannelResponses=(Channel=ECC_GameTraceChannel2,DefaultResponse=ECR_Block,bTraceType=True,bStaticObject=False,Name="Climbable")`
+
 Now you can reopen your project using the .uproject file in the root of your project folder. The plugin is installed properly now but to view the content that comes with it we need to change View Options in our content browser. Enable "Show Plugin Content" and enable the sidebar to see the plugin content folders.
 
 ![](https://github.com/TwitchBlade/ALS-Wiki/blob/master/SetupContentBrowser.jpg?raw=true)
