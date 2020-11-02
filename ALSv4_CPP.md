@@ -14,6 +14,7 @@ Resources:
 * [Migration ALSV4.3 to ALSV4.4](ALSV4_CPP-Migration-ALSV4.3-to-ALSV4.4)
 * [Footstep sounds](ALSV4_CPP-Footstep-sounds) and custom AnimNotify
 * Details on Character Setup:
+  * [Add your character to ALS Demo](ALSV4_CPP-Add-your-char)
   * How to import the ALS character into your project
   * How to import the ALS logic/BP/anims in your project if you already have a character setup there
 * Details on State Machines (which are used for what, how those interact between each other, priorities, ...)
