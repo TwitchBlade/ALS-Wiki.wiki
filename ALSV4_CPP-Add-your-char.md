@@ -24,9 +24,9 @@ and change Default Pawn Class
 |LHS_ik_hand_gun	   |ik_hand_r	|LHS_ik_hand_r|
 |hand_r	           |ik_hand_gun	|RHS_ik_hand_gun|
 |RHS_ik_hand_gun	   |ik_hand_l	|RHS_ik_hand_l|
-|ik_foot_l	   |ik_foot_l	|ik_foot_l_Offset|
+|ik_foot_l	   |foot_l	|ik_foot_l_Offset|
 |ik_foot_l	   |calf_l	|ik_knee_target_l|
-|ik_foot_r	   |ik_foot_r	|ik_foot_r_Offset|
+|ik_foot_r	   |foot_r	|ik_foot_r_Offset|
 |ik_foot_r	   |calf_r	|ik_knee_target_r|
 |ik_foot_root	   |foot_l	|foot_target_l|
 |ik_foot_root	   |foot_r	|foot_target_r|
