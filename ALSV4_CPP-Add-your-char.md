@@ -3,7 +3,7 @@
 **If you have a custom character, I strongly suggest to add your character first to the ALS Demo before integrating ALS into your game. This will give you a quick way to test if the skeleton and all other animations are correct.**
 
 
-1) Import from Blender a humanoid compatible skeleton, better if generated/exported from the UE one. Ensure the top node is named "Armature" in blender, so that you get in UE a "root" node at top of the skeleton structure. Also on Export use "Only Deform" and DEselect "Add Left Bones"
+1) Import from Blender a humanoid compatible skeleton, better if generated/exported from the UE one. Ensure the top node is named "Armature" in blender, so that you get in UE a "root" node at top of the skeleton structure. Also on Export use "Only Deform" and DEselect "Add Leaf Bones"
 
 2) Create the Virtual bones for your character BEFORE retargeting (doing it after will cause issues):
 
