@@ -33,7 +33,13 @@
 
 8) Copy the ALS BP and add your skeletal mesh in it, using the renamed ALS_AnimBPNew
 
-9) Change the character used by ALS you need change it in the Game Mode.
+9) In your characterBP add variables LandRoll*, GetUp*, Mantle* . Copy all the values from ALSCharacter BP, use the retargeted animations instead of the ALS ones.
+
+10) In your characterBP, override the functions: GetUpAnimation, GetMantleAsset, GetRollAnimation. Copy the graphs into these functions
+
+11) In your characterBP , open "Class Default", check/copy all ALS values.
+
+12) Change the character used by ALS you need change it in the Game Mode.
 
 open this BP:
 
@@ -41,6 +47,6 @@ Plugins\ALSV4_CPP\Content\AdvancedLocomotionV4\Blueprints\GameModes\ALS_GameMode
 
 and change Default Pawn Class
 
-10) If you encounter issues with hands or feet rotation go to "IK Foot" and "IK Hand" graphs, click on the nodes "Two Bones IK" and DEselect "Take Rotation from Effector Space"
+13) If you encounter issues with hands or feet rotation go to "IK Foot" and "IK Hand" graphs, click on the nodes "Two Bones IK" and DEselect "Take Rotation from Effector Space"
 
-11) If you encounter issues with the direction in which the knee or the elbow is pointing, then click again on the "Two Bones IK" and move the Effector in the 3d preview.
+14) If you encounter issues with the direction in which the knee or the elbow is pointing, then click again on the "Two Bones IK" and move the Effector in the 3d preview.
